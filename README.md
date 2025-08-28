@@ -1,0 +1,2 @@
+# multichat
+simple CLI chat
